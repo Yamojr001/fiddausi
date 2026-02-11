@@ -34,7 +34,7 @@ export default function AssignmentScreen() {
     <SafeAreaView style={styles.safeArea}>
       <ScrollView contentContainerStyle={styles.scrollContainer}>
         {/* Header */}
-        <Text style={styles.header}>Mobile app Assignment by fiddausi</Text>
+        <Text style={styles.header}>Mobile app Assignment by fiddausi Lawal</Text>
         
         {/* Greeting Message */}
         <View style={styles.greetingContainer}>
